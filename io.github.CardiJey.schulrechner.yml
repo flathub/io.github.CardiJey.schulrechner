@@ -43,7 +43,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/CardiJey/schulrechner
-        commit: 36b273e32cf7f81d4045b034abe88773c9d24de9
+        commit: a4e876802dedf5c992e1982f65c8e53daef50041
         dest: main
       - generated-sources.json
       - type: script
